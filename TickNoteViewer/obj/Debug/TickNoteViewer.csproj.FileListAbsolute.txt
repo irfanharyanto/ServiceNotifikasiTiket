@@ -1,0 +1,6 @@
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\TickNoteViewer\bin\Debug\TickNoteViewer.exe.config
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\TickNoteViewer\bin\Debug\TickNoteViewer.exe
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\TickNoteViewer\bin\Debug\TickNoteViewer.pdb
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\TickNoteViewer\obj\Debug\TickNoteViewer.exe
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\TickNoteViewer\obj\Debug\TickNoteViewer.pdb
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\TickNoteViewer\obj\Debug\TickNoteViewer.csprojResolveAssemblyReference.cache

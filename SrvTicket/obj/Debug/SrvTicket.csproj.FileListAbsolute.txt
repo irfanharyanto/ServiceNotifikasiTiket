@@ -1,0 +1,7 @@
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\bin\Debug\SrvTicket.exe.config
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\bin\Debug\SrvTicket.exe
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\bin\Debug\SrvTicket.pdb
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\obj\Debug\SrvTicket.exe
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\obj\Debug\SrvTicket.pdb
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\obj\Debug\SrvTicket.ProjectInstaller.resources
+c:\users\it.prg1\documents\visual studio 2015\Projects\SrvTicket\SrvTicket\obj\Debug\SrvTicket.csproj.GenerateResource.Cache
